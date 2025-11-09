@@ -1,13 +1,12 @@
 import './App.css'
-import DictionaryApp from './Components/Dictionary'
-
+import XDictionary from './Components/Dictionary'
 
 function App() {
 
 
   return (
     <>
-     <DictionaryApp />
+     <XDictionary />
     </>
   )
 }
